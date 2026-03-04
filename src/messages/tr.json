@@ -1,0 +1,268 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "services": "Hizmetlerimiz",
+    "about": "Kurumsal",
+    "career": "Kariyer",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "title": "Uzun Yıllara Dayanan Deneyimimizle Kurumunuzun Bir Parçası Olmak İstiyoruz",
+    "subtitle": "Deneyimli mentorlarımız ve tutkulu gençlerimizle birlikte, iş süreçlerinizi optimize ediyor, teknoloji altyapınızı güçlendiriyor ve dijital geleceğinizi birlikte inşa ediyoruz.",
+    "cta_primary": "Hizmetlerimiz",
+    "cta_secondary": "Bize Ulaşın"
+  },
+  "clients": {
+    "title": "Güvenilir İş Ortakları"
+  },
+  "services": {
+    "title": "Hizmetlerimiz",
+    "subtitle": "Kapsamlı IT danışmanlık ve teknoloji hizmetleri ile işletmenizi geleceğe taşıyoruz.",
+    "tab_consulting": "Danışmanlık",
+    "tab_technology": "Teknoloji",
+    "view_all": "Tüm Hizmetleri Gör",
+    "learn_more": "Detaylı Bilgi",
+    "overview": "Genel Bakış",
+    "benefits": "Faydalar",
+    "approach": "Yaklaşımımız",
+    "related": "İlgili Hizmetler",
+    "categories": {
+      "consulting": "Danışmanlık",
+      "technology_app": "Teknoloji - Uygulama",
+      "technology_infra": "Teknoloji - Altyapı"
+    }
+  },
+  "stats": {
+    "title": "Rakamlarla Sirdaryo",
+    "years": "Yıllık Deneyim",
+    "projects": "Tamamlanan Proje",
+    "clients": "Mutlu Müşteri",
+    "team": "Uzman Ekip"
+  },
+  "principles": {
+    "title": "Var Olmamızın 8 İlkesi",
+    "p1_title": "İletişim",
+    "p1_desc": "Teknoloji işlerinin her ne kadar sınırları olsa da, ihtiyaçlar ve problemler çoğu zaman teknik konulara bağlı değildir.",
+    "p2_title": "Bilgi",
+    "p2_desc": "Tüm yenilikler parlak fikirlerle başlar. Bunları hayata geçirmek için doğru bilgiye ihtiyacınız var.",
+    "p3_title": "İsraf mı? Masraf mı?",
+    "p3_desc": "Kaynakların ve zamanın verimli kullanılmasını anlamak, doğru yatırım kararları almanın temelidir.",
+    "p4_title": "En İyi(leme)",
+    "p4_desc": "Her kuruma aynı çözüm uymaz. Koşullarınıza en uygun çözümleri bulmak esastır.",
+    "p5_title": "Esneklik",
+    "p5_desc": "Esneklik bir tercih değil, bütünlüğü koruyarak değişime uyum sağlama zorunluluğudur.",
+    "p6_title": "Hız",
+    "p6_desc": "Doğru eğitim ve uygun hızda ilerleme, odaksız yaklaşımlardan daha iyi sonuçlar verir.",
+    "p7_title": "Kalite",
+    "p7_desc": "Aynası iştir kişinin, lafa bakılmaz. İşin kalitesi, kurumun kalitesini yansıtır.",
+    "p8_title": "Karma",
+    "p8_desc": "Biz siziz. Siz bizsiniz. Biz biriz. Birleşik ortaklık yaklaşımımızın özü budur."
+  },
+  "howWeWork": {
+    "title": "Nasıl Çalışırız",
+    "subtitle": "Projelerinizi başarıyla hayata geçirmek için kanıtlanmış metodolojimiz.",
+    "step1_title": "Keşif",
+    "step1_desc": "İş süreçlerinizi ve ihtiyaçlarınızı derinlemesine analiz ediyoruz.",
+    "step2_title": "Strateji",
+    "step2_desc": "Size özel çözüm yol haritası ve proje planı oluşturuyoruz.",
+    "step3_title": "Uygulama",
+    "step3_desc": "Çevik metodoloji ile çözümlerinizi hayata geçiriyoruz.",
+    "step4_title": "Destek",
+    "step4_desc": "Sürekli izleme, bakım ve optimizasyon hizmeti sunuyoruz."
+  },
+  "testimonials": {
+    "title": "Müşterilerimiz Ne Diyor",
+    "subtitle": "İş ortaklarımızın deneyimlerini dinleyin."
+  },
+  "cta": {
+    "title": "Projenizi Hayata Geçirmeye Hazır mısınız?",
+    "subtitle": "Uzman ekibimizle tanışın, ihtiyaçlarınıza özel çözümleri birlikte keşfedelim.",
+    "button": "Ücretsiz Danışmanlık Alın"
+  },
+  "about": {
+    "title": "Kurumsal",
+    "subtitle": "Teknoloji ile iş dünyasını buluşturan güvenilir ortağınız.",
+    "story_title": "Hikayemiz",
+    "story_p1": "Sirdaryo Danışmanlık ve Bilişim Hizmetleri A.Ş., uzun yıllara dayanan deneyimlerini paylaşmak isteyen mentorları ve tutkulu gençleriyle birlikte kurumların bir parçası olmak amacıyla kurulmuştur.",
+    "story_p2": "Sadece kendi kaynaklarımızla değil, farklı sektör ve teknoloji uzmanlığına sahip kardeş şirketlerimizle de iş birliği yaparak, kurumsal ihtiyaçlara yönelik uçtan uca kapsamlı hizmet sunuyoruz.",
+    "principles_title": "Var Olmamızın 8 İlkesi",
+    "team_title": "Ekibimiz"
+  },
+  "career": {
+    "title": "Kariyer",
+    "subtitle": "İşinizi seviyorsunuz. Sevdiğiniz işi, sizi seven bir kurumda yapmak ister misiniz?",
+    "culture_title": "Kültürümüz",
+    "culture1_title": "Mentorluk",
+    "culture1_desc": "Uzun yıllara dayanan deneyimlerini paylaşmak isteyen mentorlarımız ile sürekli gelişimi destekliyoruz.",
+    "culture2_title": "Genç Enerji",
+    "culture2_desc": "Kanı kaynayan gençlerimizle yenilikçi fikirleri hayata geçiriyor, dinamik bir çalışma ortamı sunuyoruz.",
+    "culture3_title": "Takım Ruhu",
+    "culture3_desc": "İşbirliği ve bilgi paylaşımını teşvik eden, herkesin kurumun bir parçası olduğu açık bir çalışma ortamı sunuyoruz.",
+    "positions_title": "Açık Pozisyonlar",
+    "position1_title": "Yazılım Geliştirme Uzmanı (.NET/C#)",
+    "position1_desc": "Ekibimizin bir parçası olmak üzere, .NET ve C# alanında deneyimli yazılım geliştirme uzmanı arıyoruz.",
+    "position2_title": "İçerik Editörü",
+    "position2_desc": "Dil bilgisi yetkinliği ve orta düzeyde HTML ve CSS bilgisine sahip içerik editörü arıyoruz.",
+    "no_positions": "Şu anda açık pozisyon bulunmamaktadır.",
+    "general_title": "Aradığınız Pozisyonu Bulamadınız mı?",
+    "general_desc": "Yetenek havuzumuza katılın, size uygun bir fırsat oluştuğunda ilk sizinle iletişime geçelim.",
+    "general_button": "Genel Başvuru Yapın",
+    "apply": "Başvur"
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Her türlü konuda yardım ve bilgi almak için bize ulaşabilirsiniz.",
+    "form_title": "Bize Yazın",
+    "name": "Ad Soyad",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "subject": "Konu",
+    "message": "Mesajınız",
+    "send": "Mesaj Gönder",
+    "sending": "Gönderiliyor...",
+    "success": "Mesajınız başarıyla gönderildi! En kısa sürede size dönüş yapacağız.",
+    "error": "Bir hata oluştu. Lütfen tekrar deneyin.",
+    "info_title": "İletişim Bilgileri",
+    "main_office": "Merkez Ofis",
+    "contact_office": "İrtibat Ofisi",
+    "address": "Adres",
+    "main_office_address": "Poligon Cad., Buyaka 2 Sitesi 3. Blok Apt. No: 8C/1, 34771 Ümraniye/İstanbul",
+    "contact_office_address": "Barbaros Mh. Mustafa Pehlivan Sk. 1/2, 34662 Üsküdar/İstanbul",
+    "phone_value": "+90 536 451 66 33",
+    "phone_value2": "+90 532 657 78 18",
+    "email_value": "bilgi@sirdaryo.com",
+    "hours": "Çalışma Saatleri",
+    "hours_value": "Pazartesi-Cuma, 8:00-18:00",
+    "support_247": "7/24 destek için bize ulaşabilirsiniz.",
+    "validation": {
+      "name_required": "Ad soyad zorunludur.",
+      "email_required": "E-posta zorunludur.",
+      "email_invalid": "Geçerli bir e-posta adresi giriniz.",
+      "subject_required": "Konu zorunludur.",
+      "message_required": "Mesaj zorunludur.",
+      "message_min": "Mesaj en az 10 karakter olmalıdır."
+    }
+  },
+  "footer": {
+    "description": "Uzun yıllara dayanan deneyimimizle kurumunuzun bir parçası olmak istiyoruz.",
+    "services": "Hizmetler",
+    "company": "Kurumsal",
+    "contact": "İletişim",
+    "newsletter_title": "Bültenimize Abone Olun",
+    "newsletter_placeholder": "E-posta adresiniz",
+    "newsletter_button": "Abone Ol",
+    "rights": "Tüm hakları saklıdır."
+  },
+  "notFound": {
+    "title": "Sayfa Bulunamadı",
+    "description": "Aradığınız sayfa mevcut değil veya taşınmış olabilir.",
+    "button": "Ana Sayfaya Dön"
+  },
+  "serviceItems": {
+    "business-process-consulting": {
+      "title": "İş Süreçleri Danışmanlığı",
+      "shortDesc": "Süreç yönetimi teknolojisi ve low-code çözümlerle organizasyonların çalışma şeklini dönüştürüyoruz.",
+      "description": "İş süreçlerinizi Tasarım, Modelleme, Uygulama, İzleme ve Optimizasyon aşamalarıyla yönetmenize yardımcı oluyoruz. Otomasyon entegrasyonuyla günlük operasyonlarınızda verimlilik, performans ve çeviklik sağlıyoruz.",
+      "benefits": ["Manuel veri girişini azaltma", "İşlem sürelerini iyileştirme", "Dahili prosedürleri dijitalleştirme", "Farklı departmanlar arasında kontrol ve organizasyonu geliştirme"],
+      "approach": "İş süreçleri yönetim teknolojisiyle süreçlerinizi tek bir yerden kontrol ve hızla yönetmenizi, işletmenizi ve sürdürmenizi sağlıyoruz."
+    },
+    "technology-consulting": {
+      "title": "Teknoloji Danışmanlığı",
+      "shortDesc": "Firmanızın çağın gerekliliklerini takip etmesini sağlayacak en güncel ve verimli teknoloji çözümlerini sunuyoruz.",
+      "description": "İş süreçleri uygulamalarından IT strateji geliştirmeye, altyapı değerlendirmesinden sistem tasarımına kadar kapsamlı teknoloji danışmanlığı hizmeti sunuyoruz. İş ortaklarımızla birlikte en güncel ve verimli çözümleri araştırarak müşterilerimizin optimal duruma ulaşmasını sağlıyoruz.",
+      "benefits": ["İş süreçleri uygulamaları", "IT strateji geliştirme", "Altyapı değerlendirmesi ve sistem tasarımı", "Maliyet-fayda analizi (ROI)"],
+      "approach": "Mevcut sistemlerinize özel sürekli destek ve bakım danışmanlığı ile çözüm modelleme ve operasyonel prosedürler oluşturuyoruz."
+    },
+    "project-management": {
+      "title": "Proje Yönetimi",
+      "shortDesc": "Proje planlamasından teslimata kadar tüm yaşam döngüsünü disiplinli süreçlerle yönetiyoruz.",
+      "description": "İş ve gereksinim analizleri ile proje planı oluşturmadan, mimari tasarımdan detaylı tasarımlara kadar tüm proje yaşam döngüsünü kapsayan danışmanlık hizmeti sunuyoruz. Waterfall, Scrum ve Agile gibi kanıtlanmış yazılım geliştirme metodolojilerini müşteri ihtiyaçlarına göre uyarlıyoruz.",
+      "benefits": ["En yüksek kalite standartlarında proje teslimatı", "Uluslararası standartlarda güvenli teslimat", "Paydaş koordinasyonu ve önceliklendirme", "Vizyon-gerçeklik dönüşümü"],
+      "approach": "Tüm proje paydaşlarıyla koordinasyon sağlayarak öncelikleri belirliyor ve müşteri vizyonunu uluslararası kalite standartlarında hayata geçiriyoruz."
+    },
+    "rpa": {
+      "title": "Robotik Süreç Otomasyonu (RPA)",
+      "shortDesc": "Yapay zeka ve yazılımın kesişim noktasında, yüksek hacimli tekrarlayan görevleri otomatikleştiriyoruz.",
+      "description": "RPA, geleneksel olarak insanlar tarafından gerçekleştirilen yüksek hacimli, tekrarlayan görevleri otomatikleştiren yazılım robotları kullanır. Botlar, uygulamalara giriş yapma, veri girişi, hesaplama ve işlem yürütme gibi çalışan eylemlerini mevcut BT altyapınızda değişiklik gerektirmeden taklit eder.",
+      "benefits": ["Sabit metodolojili stabil süreçlerin otomasyonu", "Standart girdilerle (Excel, PDF, e-posta) çalışma", "Kural tabanlı ve öngörülebilir karar çerçeveleri", "Minimum 2 FTE tasarrufu sağlayan otomasyon"],
+      "approach": "Otomasyona uygun süreçleri tespit ediyor, mevcut sistemler üzerine katman olarak hızlı ve verimli bir şekilde RPA teknolojisini devreye alıyoruz."
+    },
+    "erp": {
+      "title": "ERP Sistemleri",
+      "shortDesc": "Teknoloji, hizmet ve insan kaynakları genelinde birden fazla iş fonksiyonunu otomatikleştiren entegre yazılım çözümleri sunuyoruz.",
+      "description": "ERP, satın alma, muhasebe, finansal raporlama, karlılık belirsizliği ve stok durumu gibi sorunlara köklü bir çözüm sunar. Farklı departmanlardan gelen verileri birleşik bir depoda konsolide ederek operasyonları düzenler ve iş gücü kapasitesini serbest bırakır.",
+      "benefits": ["Birden fazla departmandan veri konsolidasyonu", "Manuel iş ve operasyonel tekrarların azaltılması", "Bilinçli kaynak planlama kararları", "Daha sorunsuz ve verimli operasyonlar"],
+      "approach": "ERP yazılımı uygulama desteği, çalışan eğitimi ve değişim yönetimi, iş gereksinim analizi ve teknik şartname geliştirme ile süreç iyileştirme çözümleri sunuyoruz."
+    },
+    "crm": {
+      "title": "CRM Sistemleri",
+      "shortDesc": "Özel geliştirme, uygulama yönetimi ve iş süreci danışmanlığı ile müşteri ilişkilerinizi güçlendiriyoruz.",
+      "description": "CRM danışmanlarımız, özel geliştirme, uygulama yönetimi ve iş süreci dış kaynak kullanımı gibi müşteriler için operasyon hizmetleri sunmaktan sorumludur. Uygulama sonrası canlı operasyonlar için destek ortamları geliştiriyor ve müşteri uygulamalarının ve teknoloji altyapısının bakımına yardımcı oluyoruz.",
+      "benefits": ["Kapsamlı iş çözümleri konumlandırma ve uygulama", "Dış tedarikçi ilişkileri yönetimi", "Üst düzey teknoloji yol haritası oluşturma", "Müşteri ihtiyaçlarını teknik kısıtlamalarla dengeleme"],
+      "approach": "Küresel ölçekte stratejik koordinasyon sağlayarak iş hedeflerinize uyumlu CRM programlarını optimize ediyor ve uyguluyoruz."
+    },
+    "remote-work": {
+      "title": "Uzaktan Çalışma Hizmetleri",
+      "shortDesc": "Ofis dışında çalışan ekiplerinizin üretkenliğini korumak için kapsamlı uzaktan çalışma çözümleri sunuyoruz.",
+      "description": "Uzaktan çalışma düzenlemelerinde temel endişe olan çalışan verimliliğini korumaya yönelik çözümler sunuyoruz. Yöneticilerin çalışma süreleri ve mola sürelerini izleyebilmesini, proje yönetim sistemleriyle entegrasyon sağlamasını ve zaman kayıplarını tespit etmesini mümkün kılıyoruz.",
+      "benefits": ["Çalışma süresi ve mola izleme", "Proje yönetim sistemi entegrasyonu", "Detaylı verimlilik raporları", "Zaman kayıplarını tespit ve önleme"],
+      "approach": "Uzaktan operasyonlarınızı güvenle yönetmenizi sağlayacak hesap verebilirlik ve iş akışı engeli tespiti araçları sunuyoruz."
+    },
+    "risk-management": {
+      "title": "Risk ve Uyum Yönetimi",
+      "shortDesc": "Risklerin tanımlanması, değerlendirilmesi ve önceliklendirilmesiyle proaktif risk yönetimi sağlıyoruz.",
+      "description": "Risk yönetimi hizmetimiz risklerin tanımlanması, değerlendirilmesi ve önceliklendirilmesini kapsar. Olumsuz olayların olasılığını veya etkisini en aza indirmek için koordineli kaynak tahsisi, izleme ve kontrol önlemleri uyguluyoruz. Ayrıca uygulama yaşam döngüsü yönetimi (ALM) ile yazılım programlarınızın tam ürün yaşam döngüsünü yönetiyoruz.",
+      "benefits": ["Koordineli kaynak tahsisi ile risk minimizasyonu", "İzleme ve kontrol önlemleri", "Fırsat gerçekleştirme optimizasyonu", "Uygulama yaşam döngüsü yönetimi (ALM)"],
+      "approach": "Gereksinim yönetimi, yazılım mimarisi, kalite güvencesi, bakım operasyonları, değişim yönetimi ve versiyon yönetimini kapsayan yapılandırılmış bir yaklaşım sunuyoruz."
+    },
+    "software-integration": {
+      "title": "Yazılım ve Sistem Entegratörlüğü",
+      "shortDesc": "Bir veya birden fazla altyapıyı birleştirerek doğru ve düzenli çalışan tek bir sistem haline getiriyoruz.",
+      "description": "Sistem Entegrasyonu, bir veya birden fazla altyapının birleştirilerek doğru ve düzenli çalışan tek bir sistem haline getirilmesidir. Uzmanlarımız çeşitli teknikleri kullanarak ayrı sistemleri tek bir yerde toplar ve modern teknolojik uzmanlıklarıyla sorunsuz yönetim sağlar.",
+      "benefits": ["Farklı sistemlerin tek noktadan yönetimi", "Maliyet ve risklerin azaltılması", "Performans iyileştirmelerinin maksimize edilmesi", "Mevcut yazılım ve donanımın verimli kullanımı"],
+      "approach": "Ayrı sistemleri çeşitli entegrasyon teknikleriyle birleştirerek tek bir noktadan sorunsuz yönetim sağlıyoruz."
+    },
+    "data-center": {
+      "title": "Veri Merkezi Yönetimi",
+      "shortDesc": "Veri merkezi içindeki teknik ve BT sorunlarını denetleme ve yönetme hizmeti sunuyoruz.",
+      "description": "Veri Merkezi Yönetimi, bilgisayar ve sunucu operasyonlarının yönetimi, büyük hacimlerde veri, hizmet ve uygulamaların işlenmesi ile veri koruma ve güvenliğinin sağlanmasını kapsar. Sanal sistemler, özel sistemler ve otomasyon dahil diğer BT sistemleriyle entegre çalışır.",
+      "benefits": ["Maliyet ve karmaşıklık azaltma", "Optimal kullanılabilirlik artışı", "Operasyonel verimlilik iyileştirmesi", "Proje yaşam döngüsü boyunca destek"],
+      "approach": "Veri merkezi projesinin tüm yaşam döngüsü boyunca güvenilir güç yönetimi ortağı olarak başlangıçtan tamamlanmaya kadar destek sağlıyoruz."
+    },
+    "server": {
+      "title": "Sunucu Barındırma",
+      "shortDesc": "Üçüncü taraf sağlayıcının veri merkezi tesisinde sunucularınız için alan kiralama hizmeti sunuyoruz.",
+      "description": "Sunucu barındırma, sunucularınız ve diğer bilgi işlem ekipmanlarınız için üçüncü taraf sağlayıcının veri merkezi tesisinde alan kiralamaktır. Bina tesisleri, ağ altyapısı, fiziksel güvenlik önlemleri, yedekli güç sistemleri ve soğutma bileşenlerini kapsar.",
+      "benefits": ["Kendi tesisinizi kurma sermaye harcamalarının ortadan kaldırılması", "Fiziksel sunucularınız üzerinde tam kontrol", "Ağ altyapısı ve fiziksel güvenlik", "Yedekli güç ve soğutma sistemleri"],
+      "approach": "Sunucu barındırma hizmetimizle sermaye harcamalarınızı ortadan kaldırırken fiziksel sunucularınız üzerinde tam sahiplik ve kontrol sağlıyoruz."
+    },
+    "user-support": {
+      "title": "Son Kullanıcı Desteği",
+      "shortDesc": "Programcı olmayan kullanıcıların bilgisayar uygulamaları ve sistemleriyle daha etkili çalışmasını sağlıyoruz.",
+      "description": "Son kullanıcı destek hizmetimiz, teknik olmayan kullanıcıların teknoloji geliştirme sürecine daha iyi entegre olmasını sağlar. Yerinde destek ile rutin ziyaretler ve doğrudan rehberlik, teknik güncellemeler ve yazılım çözümleri konusunda uygulamalı destek sunuyoruz.",
+      "benefits": ["Son kullanıcıların daha hızlı ve verimli çalışması", "Proaktif bakım ve sorun önleme", "Sürekli yönetim ve güncelleme", "Sistem güvenilirliği ve kullanıcı üretkenliği"],
+      "approach": "Rutin yerinde ziyaretlerle cihazlarınızın güncel ve sorunsuz kalmasını sağlıyor, iş operasyonlarını aksatabilecek sorunları önceden tespit edip önlüyoruz."
+    },
+    "network": {
+      "title": "Ağ Yönetimi",
+      "shortDesc": "Bilgisayar ağlarınızı yönetme, hata analizi, performans yönetimi ve kalite bakımı hizmeti sunuyoruz.",
+      "description": "Ağ yönetimi hizmetimiz hata yönetimi, yapılandırma yönetimi, kullanım izleme, faturalandırma yönetimi, performans yönetimi ve güvenlik yönetimini kapsar. İşlevsel ve verimli ağ sistemleri tasarlıyor, bilgisayar ağlarını kuruyor ve kontrol ediyoruz.",
+      "benefits": ["İşlevsel ve verimli ağ sistemleri tasarımı", "Planlı ağ kullanılabilirliği sağlama", "Veritabanı koruma ve güvenlik sistemleri", "Günlük yedekleme dahil rutin ağ görevleri"],
+      "approach": "Sunucu, ağ uygulamaları ve kaynak yönetiminden antivirüs, güvenlik duvarı güncellemelerine ve kimlik doğrulama yapılandırmasına kadar kapsamlı ağ yönetimi sunuyoruz."
+    },
+    "security": {
+      "title": "Güvenlik",
+      "shortDesc": "Bilgi risklerini azaltarak bilgilerin korunması uygulamalarını hayata geçiriyoruz.",
+      "description": "Bilgi güvenliği, bilgi risklerini azaltarak bilgilerin korunması uygulamasıdır. Bilgi varlıklarını yetkisiz erişim, kötüye kullanım, ifşa, bozulma, silme veya değiştirmeye karşı korumayı hedefler. Gizlilik, bütünlük ve kullanılabilirlik olmak üzere üç kritik sütun arasında denge sağlarız.",
+      "benefits": ["Varlık tanımlama ve tehdit değerlendirmesi", "Risk değerlendirme ve tedavi", "Uygun güvenlik kontrollerinin seçimi ve uygulanması", "Sürekli izleme ve iyileştirme fırsatları"],
+      "approach": "Bilgileri, varlıkları, potansiyel tehditleri ve güvenlik açıklarını belirliyor, riskleri değerlendiriyor ve uygun kontrol önlemlerini uygulayarak sistematik bir güvenlik süreci yürütüyoruz."
+    },
+    "cloud": {
+      "title": "Bulut Çözümleri",
+      "shortDesc": "İnternet bağlantılı veri merkezleri aracılığıyla isteğe bağlı bilgi işlem kaynakları ve veri depolama hizmeti sunuyoruz.",
+      "description": "Bulut hizmetimiz, internet bağlantılı veri merkezleri aracılığıyla isteğe bağlı bilgi işlem kaynakları ve veri depolama sağlar. Kullanıcıların altta yatan altyapıyı doğrudan yönetmesine gerek kalmadan özel kurumsal bulut sunucuları, yüksek kullanılabilirlik, yük dengeleme ve hızlı veri yedekleme sunar.",
+      "benefits": ["Özel kurumsal bulut sunucuları", "Yüksek kullanılabilirlik ve yük dengeleme", "Hızlı veri yedekleme ve kurtarma", "Ölçekte maliyet etkin operasyonlar"],
+      "approach": "Kaynak paylaşımı ilkeleri, donanım sanallaştırma, hizmet odaklı mimari ve otomatik bilgi işlem yeteneği yönetimi ile bulut altyapınızı oluşturuyoruz."
+    }
+  }
+}

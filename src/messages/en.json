@@ -1,0 +1,268 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "Corporate",
+    "career": "Career",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "We Want to Be Part of Your Organization With Our Years of Experience",
+    "subtitle": "Together with our experienced mentors and passionate youth, we optimize your business processes, strengthen your technology infrastructure, and build your digital future together.",
+    "cta_primary": "Our Services",
+    "cta_secondary": "Contact Us"
+  },
+  "clients": {
+    "title": "Trusted Partners"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "We drive your business forward with comprehensive IT consulting and technology services.",
+    "tab_consulting": "Consulting",
+    "tab_technology": "Technology",
+    "view_all": "View All Services",
+    "learn_more": "Learn More",
+    "overview": "Overview",
+    "benefits": "Benefits",
+    "approach": "Our Approach",
+    "related": "Related Services",
+    "categories": {
+      "consulting": "Consulting",
+      "technology_app": "Technology - Applications",
+      "technology_infra": "Technology - Infrastructure"
+    }
+  },
+  "stats": {
+    "title": "Sirdaryo in Numbers",
+    "years": "Years of Experience",
+    "projects": "Completed Projects",
+    "clients": "Happy Clients",
+    "team": "Expert Team"
+  },
+  "principles": {
+    "title": "8 Principles Why We Exist",
+    "p1_title": "Communication",
+    "p1_desc": "Although technology has its limits, needs and problems are often not related to technical issues.",
+    "p2_title": "Knowledge",
+    "p2_desc": "All innovations start with bright ideas. You need the right information to bring them to life.",
+    "p3_title": "Waste or Cost?",
+    "p3_desc": "Understanding efficient use of resources and time is the foundation of making the right investment decisions.",
+    "p4_title": "Optimization",
+    "p4_desc": "The same solution doesn't fit every organization. Finding solutions best suited to your circumstances is essential.",
+    "p5_title": "Flexibility",
+    "p5_desc": "Flexibility is not a choice but a necessity to adapt to change while maintaining integrity.",
+    "p6_title": "Speed",
+    "p6_desc": "Proper training and progressing at the right pace yields better results than unfocused approaches.",
+    "p7_title": "Quality",
+    "p7_desc": "A person mirrors their work; words are not relied upon. Work quality reflects organizational quality.",
+    "p8_title": "Integration",
+    "p8_desc": "We are you. You are us. We are one. This is the essence of our unified partnership approach."
+  },
+  "howWeWork": {
+    "title": "How We Work",
+    "subtitle": "Our proven methodology to successfully deliver your projects.",
+    "step1_title": "Discovery",
+    "step1_desc": "We deeply analyze your business processes and needs.",
+    "step2_title": "Strategy",
+    "step2_desc": "We create a custom solution roadmap and project plan.",
+    "step3_title": "Implementation",
+    "step3_desc": "We bring your solutions to life using agile methodology.",
+    "step4_title": "Support",
+    "step4_desc": "We provide continuous monitoring, maintenance, and optimization."
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Hear about the experiences of our business partners."
+  },
+  "cta": {
+    "title": "Ready to Bring Your Project to Life?",
+    "subtitle": "Meet our expert team and discover custom solutions for your needs.",
+    "button": "Get Free Consultation"
+  },
+  "about": {
+    "title": "Corporate",
+    "subtitle": "Your trusted partner connecting technology with business.",
+    "story_title": "Our Story",
+    "story_p1": "Sirdaryo Consulting and IT Services Inc. was founded with the mission of becoming part of organizations, bringing together mentors willing to share decades of experience and passionate young professionals.",
+    "story_p2": "We collaborate not only with our own resources but also with sister companies possessing diverse sector and technology expertise, delivering comprehensive end-to-end services tailored to organizational needs.",
+    "principles_title": "8 Principles Why We Exist",
+    "team_title": "Our Team"
+  },
+  "career": {
+    "title": "Career",
+    "subtitle": "You love your work. Would you like to do it at an organization that loves you?",
+    "culture_title": "Our Culture",
+    "culture1_title": "Mentorship",
+    "culture1_desc": "We support continuous development with mentors willing to share their decades of experience.",
+    "culture2_title": "Young Energy",
+    "culture2_desc": "We bring innovative ideas to life with our passionate youth, offering a dynamic work environment.",
+    "culture3_title": "Team Spirit",
+    "culture3_desc": "We offer an open work environment that encourages collaboration and knowledge sharing, where everyone is part of the organization.",
+    "positions_title": "Open Positions",
+    "position1_title": "Software Development Specialist (.NET/C#)",
+    "position1_desc": "We are looking for an experienced software development specialist in .NET and C# to join our team.",
+    "position2_title": "Content Editor",
+    "position2_desc": "We are looking for a content editor with grammar proficiency and intermediate HTML and CSS knowledge.",
+    "no_positions": "There are currently no open positions.",
+    "general_title": "Can't Find the Position You're Looking For?",
+    "general_desc": "Join our talent pool and we'll be the first to contact you when a suitable opportunity arises.",
+    "general_button": "Submit General Application",
+    "apply": "Apply"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "You can reach us for assistance and information on any matter.",
+    "form_title": "Write to Us",
+    "name": "Full Name",
+    "email": "Email",
+    "phone": "Phone",
+    "subject": "Subject",
+    "message": "Your Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Your message has been sent successfully! We will get back to you as soon as possible.",
+    "error": "An error occurred. Please try again.",
+    "info_title": "Contact Information",
+    "main_office": "Main Office",
+    "contact_office": "Contact Office",
+    "address": "Address",
+    "main_office_address": "Poligon Cad., Buyaka 2 Sitesi 3. Blok Apt. No: 8C/1, 34771 Ümraniye/İstanbul",
+    "contact_office_address": "Barbaros Mh. Mustafa Pehlivan Sk. 1/2, 34662 Üsküdar/İstanbul",
+    "phone_value": "+90 536 451 66 33",
+    "phone_value2": "+90 532 657 78 18",
+    "email_value": "bilgi@sirdaryo.com",
+    "hours": "Business Hours",
+    "hours_value": "Monday-Friday, 8:00-18:00",
+    "support_247": "24/7 support available for all inquiries.",
+    "validation": {
+      "name_required": "Full name is required.",
+      "email_required": "Email is required.",
+      "email_invalid": "Please enter a valid email address.",
+      "subject_required": "Subject is required.",
+      "message_required": "Message is required.",
+      "message_min": "Message must be at least 10 characters."
+    }
+  },
+  "footer": {
+    "description": "We want to be part of your organization with our years of experience.",
+    "services": "Services",
+    "company": "Corporate",
+    "contact": "Contact",
+    "newsletter_title": "Subscribe to Our Newsletter",
+    "newsletter_placeholder": "Your email address",
+    "newsletter_button": "Subscribe",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist or may have been moved.",
+    "button": "Back to Home"
+  },
+  "serviceItems": {
+    "business-process-consulting": {
+      "title": "Business Process Consulting",
+      "shortDesc": "We transform how organizations operate with process management technology and low-code solutions.",
+      "description": "We help you manage your business processes through Design, Modeling, Implementation, Monitoring and Optimization phases. We deliver efficiency, performance and agility in your daily operations through automation integration.",
+      "benefits": ["Reducing manual data entry", "Improving processing timeframes", "Digitizing internal procedures", "Enhancing control and organization across departments"],
+      "approach": "We enable you to manage, operate and sustain your processes in one place with control and speed through business process management technology."
+    },
+    "technology-consulting": {
+      "title": "Technology Consulting",
+      "shortDesc": "We deliver the most current and efficient technology solutions to keep your company ahead.",
+      "description": "We provide comprehensive technology consulting from business process applications to IT strategy development, from infrastructure assessment to system design. We research the most current and efficient solutions with our partners to help clients reach their optimal state.",
+      "benefits": ["Business process applications", "IT strategy development", "Infrastructure assessment and system design", "Cost-benefit analysis (ROI)"],
+      "approach": "We create continuous system-specific support and maintenance consulting along with solution modeling and operational procedures."
+    },
+    "project-management": {
+      "title": "Project Management",
+      "shortDesc": "We manage the entire project lifecycle from planning to delivery with disciplined processes.",
+      "description": "We provide consulting covering the entire project lifecycle from business and requirement analyses to project plan creation, from architectural design to detailed designs. We adapt proven software development methodologies like Waterfall, Scrum and Agile to client needs.",
+      "benefits": ["Project delivery at highest quality standards", "Secure delivery at international standards", "Stakeholder coordination and prioritization", "Vision-to-reality transformation"],
+      "approach": "We coordinate with all project stakeholders to set priorities and bring client vision to life at international quality standards."
+    },
+    "rpa": {
+      "title": "Robotic Process Automation (RPA)",
+      "shortDesc": "At the intersection of AI and software, we automate high-volume repetitive tasks.",
+      "description": "RPA uses software robots to automate high-volume, repetitive tasks traditionally performed by humans. Bots mimic employee actions like entering applications, inputting data, performing calculations and executing transactions without requiring changes to your existing IT infrastructure.",
+      "benefits": ["Automation of stable processes with fixed methodologies", "Working with standard inputs (Excel, PDF, email)", "Rule-based and predictable decision frameworks", "Automation delivering minimum 2 FTE savings"],
+      "approach": "We identify processes suitable for automation and rapidly deploy RPA technology as an overlay to existing systems."
+    },
+    "erp": {
+      "title": "ERP Systems",
+      "shortDesc": "We deliver integrated software solutions that automate multiple business functions across technology, services and human resources.",
+      "description": "ERP provides a root solution to problems such as procurement, accounting, financial reporting, profitability uncertainty and inventory status. It consolidates data from multiple departments into a unified repository, streamlining operations and freeing up workforce capacity.",
+      "benefits": ["Data consolidation from multiple departments", "Reduction of manual work and operational redundancy", "Informed resource planning decisions", "Smoother and more efficient operations"],
+      "approach": "We provide ERP software implementation support, employee training and change management, business requirement analysis and process improvement solutions."
+    },
+    "crm": {
+      "title": "CRM Systems",
+      "shortDesc": "We strengthen your customer relationships with custom development, application management and business process consulting.",
+      "description": "Our CRM consultants are responsible for providing operational services including custom development, application management and business process outsourcing. We develop support environments for post-implementation live operations and assist in maintaining client applications and technology infrastructure.",
+      "benefits": ["Comprehensive business solution positioning and implementation", "External vendor relationship management", "High-level technology roadmap creation", "Balancing customer needs with technical constraints"],
+      "approach": "We optimize and implement CRM programs aligned with your business goals through strategic coordination at global scale."
+    },
+    "remote-work": {
+      "title": "Remote Work Services",
+      "shortDesc": "We provide comprehensive remote work solutions to maintain productivity of teams working outside the office.",
+      "description": "We provide solutions focused on maintaining employee productivity, the primary concern in remote work arrangements. We enable managers to monitor work duration and break times, integrate with project management systems, and identify time losses.",
+      "benefits": ["Work duration and break monitoring", "Project management system integration", "Detailed productivity reports", "Time loss identification and prevention"],
+      "approach": "We provide accountability and workflow obstacle detection tools to confidently manage your remote operations."
+    },
+    "risk-management": {
+      "title": "Risk & Compliance Management",
+      "shortDesc": "We provide proactive risk management through identification, assessment and prioritization of risks.",
+      "description": "Our risk management service covers identification, assessment and prioritization of risks. We implement coordinated resource allocation, monitoring and control measures to minimize probability or impact of adverse events. We also manage the full product lifecycle of your software programs through Application Lifecycle Management (ALM).",
+      "benefits": ["Risk minimization through coordinated resource allocation", "Monitoring and control measures", "Opportunity realization optimization", "Application Lifecycle Management (ALM)"],
+      "approach": "We provide a structured approach covering requirement management, software architecture, quality assurance, maintenance operations, change management and version management."
+    },
+    "software-integration": {
+      "title": "Software & System Integration",
+      "shortDesc": "We combine one or more infrastructures into a single properly functioning system.",
+      "description": "System Integration involves combining one or more infrastructures into a single properly functioning system. Our professionals employ various techniques to consolidate separate systems into one location and ensure seamless management with modern technological expertise.",
+      "benefits": ["Single-point management of different systems", "Cost and risk reduction", "Maximized performance improvements", "Efficient use of existing software and hardware"],
+      "approach": "We combine separate systems with various integration techniques to provide seamless management from a single point."
+    },
+    "data-center": {
+      "title": "Data Center Management",
+      "shortDesc": "We provide oversight and management of technical and IT issues within data centers.",
+      "description": "Data Center Management encompasses management of computer and server operations, handling large volumes of data, services and applications, and ensuring data protection and security. It integrates with other IT systems including virtual systems, dedicated systems and automation.",
+      "benefits": ["Cost and complexity reduction", "Enhanced optimal availability", "Improved operational efficiency", "Support throughout project lifecycle"],
+      "approach": "We provide support throughout the entire lifecycle of data center projects as a reliable power management partner from initiation to completion."
+    },
+    "server": {
+      "title": "Server Hosting",
+      "shortDesc": "We provide space rental for your servers in third-party provider data center facilities.",
+      "description": "Server hosting means renting space for your servers and other computing equipment in a third-party provider's data center facility. It encompasses building facilities, network infrastructure, physical security measures, redundant power systems and cooling components.",
+      "benefits": ["Elimination of capital expenditures for building your own facility", "Full control over your physical servers", "Network infrastructure and physical security", "Redundant power and cooling systems"],
+      "approach": "Our server hosting service eliminates your capital expenditures while maintaining full ownership and control of your physical servers."
+    },
+    "user-support": {
+      "title": "End-User Support",
+      "shortDesc": "We enable non-programmers to work more effectively with computer applications and systems.",
+      "description": "Our end-user support service helps non-technical users integrate better into the technology development process. We provide on-site support through routine visits and direct guidance, technical updates and hands-on support for software solutions.",
+      "benefits": ["Faster and more efficient end-user operations", "Proactive maintenance and issue prevention", "Continuous management and updates", "System reliability and user productivity"],
+      "approach": "Through routine on-site visits, we ensure your devices remain current and problem-free, proactively identifying and preventing issues that could disrupt business operations."
+    },
+    "network": {
+      "title": "Network Management",
+      "shortDesc": "We provide computer network management, fault analysis, performance management and quality maintenance.",
+      "description": "Our network management service covers fault management, configuration management, usage monitoring, billing management, performance management and security management. We design functional and efficient network systems, install and control computer networks.",
+      "benefits": ["Functional and efficient network system design", "Scheduled network availability", "Database protection and security systems", "Routine network tasks including daily backups"],
+      "approach": "We provide comprehensive network management from server, application and resource management to antivirus, firewall updates and authentication configuration."
+    },
+    "security": {
+      "title": "Security",
+      "shortDesc": "We implement information protection practices by reducing information risks.",
+      "description": "Information security involves protecting data by reducing information risks. It aims to safeguard information assets against unauthorized access, misuse, disclosure, corruption, deletion or modification. We maintain balance across three critical pillars: confidentiality, integrity and availability.",
+      "benefits": ["Asset identification and threat assessment", "Risk assessment and treatment", "Selection and implementation of appropriate security controls", "Continuous monitoring and improvement opportunities"],
+      "approach": "We identify information, assets, potential threats and vulnerabilities, assess risks and implement appropriate control measures through a systematic security process."
+    },
+    "cloud": {
+      "title": "Cloud Solutions",
+      "shortDesc": "We provide on-demand computing resources and data storage through internet-connected data centers.",
+      "description": "Our cloud service provides on-demand computing resources and data storage through internet-connected data centers. It offers dedicated corporate cloud servers, high availability, load balancing and rapid data backup without requiring users to directly manage underlying infrastructure.",
+      "benefits": ["Dedicated corporate cloud servers", "High availability and load balancing", "Rapid data backup and recovery", "Cost-effective operations at scale"],
+      "approach": "We build your cloud infrastructure with resource sharing principles, hardware virtualization, service-oriented architecture and automated computing capability management."
+    }
+  }
+}

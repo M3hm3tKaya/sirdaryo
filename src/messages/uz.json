@@ -1,0 +1,268 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "services": "Xizmatlar",
+    "about": "Korporativ",
+    "career": "Karyera",
+    "contact": "Aloqa"
+  },
+  "hero": {
+    "title": "Ko'p yillik tajribamiz bilan tashkilotingizning bir qismi bo'lishni xohlaymiz",
+    "subtitle": "Tajribali mentorlarimiz va ishtiyoqli yoshlarimiz bilan birga, biznes jarayonlaringizni optimallashtiramiz, texnologiya infratuzilmangizni mustahkamlaymiz va raqamli kelajagingizni birga quramiz.",
+    "cta_primary": "Xizmatlarimiz",
+    "cta_secondary": "Biz bilan bog'laning"
+  },
+  "clients": {
+    "title": "Ishonchli hamkorlar"
+  },
+  "services": {
+    "title": "Xizmatlarimiz",
+    "subtitle": "Keng qamrovli IT maslahat va texnologiya xizmatlari bilan biznesingizni oldinga siljitamiz.",
+    "tab_consulting": "Maslahat",
+    "tab_technology": "Texnologiya",
+    "view_all": "Barcha xizmatlarni ko'rish",
+    "learn_more": "Batafsil",
+    "overview": "Umumiy ko'rinish",
+    "benefits": "Foydalari",
+    "approach": "Yondashuvimiz",
+    "related": "Tegishli xizmatlar",
+    "categories": {
+      "consulting": "Maslahat",
+      "technology_app": "Texnologiya - Ilovalar",
+      "technology_infra": "Texnologiya - Infratuzilma"
+    }
+  },
+  "stats": {
+    "title": "Raqamlarda Sirdaryo",
+    "years": "Yillik tajriba",
+    "projects": "Yakunlangan loyihalar",
+    "clients": "Mamnun mijozlar",
+    "team": "Mutaxassis jamoa"
+  },
+  "principles": {
+    "title": "Mavjudligimizning 8 tamoyili",
+    "p1_title": "Muloqot",
+    "p1_desc": "Texnologiyaning chegaralari bo'lsa-da, ehtiyojlar va muammolar ko'pincha texnik masalalarga bog'liq emas.",
+    "p2_title": "Bilim",
+    "p2_desc": "Barcha innovatsiyalar porloq g'oyalardan boshlanadi. Ularni amalga oshirish uchun to'g'ri ma'lumot kerak.",
+    "p3_title": "Isrof yoki xarajat?",
+    "p3_desc": "Resurslar va vaqtdan samarali foydalanishni tushunish to'g'ri investitsiya qarorlarining asosidir.",
+    "p4_title": "Optimallashtirish",
+    "p4_desc": "Har bir tashkilotga bir xil yechim mos kelmaydi. Sharoitlaringizga eng mos yechimlarni topish muhimdir.",
+    "p5_title": "Moslashuvchanlik",
+    "p5_desc": "Moslashuvchanlik tanlov emas, yaxlitlikni saqlagan holda o'zgarishlarga moslashish zaruratidir.",
+    "p6_title": "Tezlik",
+    "p6_desc": "To'g'ri ta'lim va mos tezlikda ilgarilanish e'tiborsiz yondashuvlardan yaxshiroq natijalar beradi.",
+    "p7_title": "Sifat",
+    "p7_desc": "Ish sifati tashkilot sifatini aks ettiradi. So'zga emas, ishga qaraladi.",
+    "p8_title": "Integratsiya",
+    "p8_desc": "Biz - sizsiz. Siz - bizsiz. Biz birlikdamiz. Bu bizning birlashgan hamkorlik yondashuvimizning mohiyatidir."
+  },
+  "howWeWork": {
+    "title": "Qanday ishlaymiz",
+    "subtitle": "Loyihalaringizni muvaffaqiyatli amalga oshirish uchun isbotlangan metodologiyamiz.",
+    "step1_title": "Kashfiyot",
+    "step1_desc": "Biznes jarayonlaringiz va ehtiyojlaringizni chuqur tahlil qilamiz.",
+    "step2_title": "Strategiya",
+    "step2_desc": "Sizga moslashtirilgan yechim yo'l xaritasi va loyiha rejasini yaratamiz.",
+    "step3_title": "Amalga oshirish",
+    "step3_desc": "Agile metodologiyasi yordamida yechimlaringizni hayotga tatbiq etamiz.",
+    "step4_title": "Qo'llab-quvvatlash",
+    "step4_desc": "Uzluksiz monitoring, texnik xizmat va optimallashtirish xizmatini taqdim etamiz."
+  },
+  "testimonials": {
+    "title": "Mijozlarimiz nima deydi",
+    "subtitle": "Biznes hamkorlarimizning tajribalarini tinglang."
+  },
+  "cta": {
+    "title": "Loyihangizni hayotga tatbiq etishga tayyormisiz?",
+    "subtitle": "Mutaxassis jamoamiz bilan tanishing va ehtiyojlaringizga moslashtirilgan yechimlarni birga kashf eting.",
+    "button": "Bepul maslahat oling"
+  },
+  "about": {
+    "title": "Korporativ",
+    "subtitle": "Texnologiya va biznesni birlashtiruvchi ishonchli hamkoringiz.",
+    "story_title": "Hikoyamiz",
+    "story_p1": "Sirdaryo Maslahat va IT Xizmatlari A.Sh., o'nlab yillik tajribasini ulashishga tayyor mentorlarni va ishtiyoqli yosh mutaxassislarni birlashtirgan holda tashkilotlarning bir qismiga aylanish missiyasi bilan tashkil etilgan.",
+    "story_p2": "Biz nafaqat o'z resurslarimiz bilan, balki turli soha va texnologiya tajribasiga ega tashkilotlar bilan hamkorlikda tashkiliy ehtiyojlarga moslashtirilgan keng qamrovli xizmatlar ko'rsatamiz.",
+    "principles_title": "Mavjudligimizning 8 tamoyili",
+    "team_title": "Jamoamiz"
+  },
+  "career": {
+    "title": "Karyera",
+    "subtitle": "Ishingizni yaxshi ko'rasiz. Sizni yaxshi ko'radigan tashkilotda ishlashni xohlaysizmi?",
+    "culture_title": "Madaniyatimiz",
+    "culture1_title": "Mentorlik",
+    "culture1_desc": "O'nlab yillik tajribasini ulashishga tayyor mentorlarimiz bilan uzluksiz rivojlanishni qo'llab-quvvatlaymiz.",
+    "culture2_title": "Yosh energiya",
+    "culture2_desc": "Ishtiyoqli yoshlarimiz bilan innovatsion g'oyalarni hayotga tatbiq etamiz, dinamik ish muhitini taklif etamiz.",
+    "culture3_title": "Jamoa ruhi",
+    "culture3_desc": "Hamkorlik va bilim almashuvini rag'batlantiruvchi, har bir kishi tashkilotning bir qismi bo'lgan ochiq ish muhitini taklif etamiz.",
+    "positions_title": "Ochiq lavozimlar",
+    "position1_title": "Dasturiy ta'minot ishlab chiqish mutaxassisi (.NET/C#)",
+    "position1_desc": "Jamoamizga qo'shilish uchun .NET va C# sohasida tajribali dasturiy ta'minot ishlab chiqish mutaxassisini qidiryapmiz.",
+    "position2_title": "Kontent muharriri",
+    "position2_desc": "Grammatika yetkinligi va o'rta darajadagi HTML va CSS bilimiga ega kontent muharririni qidiryapmiz.",
+    "no_positions": "Hozirda ochiq lavozimlar mavjud emas.",
+    "general_title": "Qidirayotgan lavozimni topa olmadingizmi?",
+    "general_desc": "Iste'dod hovuzimizga qo'shiling, sizga mos imkoniyat paydo bo'lganda birinchi bo'lib siz bilan bog'lanamiz.",
+    "general_button": "Umumiy ariza topshirish",
+    "apply": "Ariza topshirish"
+  },
+  "contact": {
+    "title": "Aloqa",
+    "subtitle": "Har qanday masalada yordam va ma'lumot olish uchun biz bilan bog'lanishingiz mumkin.",
+    "form_title": "Bizga yozing",
+    "name": "Ism familiya",
+    "email": "Elektron pochta",
+    "phone": "Telefon",
+    "subject": "Mavzu",
+    "message": "Xabaringiz",
+    "send": "Xabar yuborish",
+    "sending": "Yuborilmoqda...",
+    "success": "Xabaringiz muvaffaqiyatli yuborildi! Tez orada siz bilan bog'lanamiz.",
+    "error": "Xatolik yuz berdi. Iltimos, qayta urinib ko'ring.",
+    "info_title": "Aloqa ma'lumotlari",
+    "main_office": "Bosh ofis",
+    "contact_office": "Aloqa ofisi",
+    "address": "Manzil",
+    "main_office_address": "Poligon Cad., Buyaka 2 Sitesi 3. Blok Apt. No: 8C/1, 34771 Ümraniye/Istanbul",
+    "contact_office_address": "Barbaros Mh. Mustafa Pehlivan Sk. 1/2, 34662 Üsküdar/Istanbul",
+    "phone_value": "+90 536 451 66 33",
+    "phone_value2": "+90 532 657 78 18",
+    "email_value": "bilgi@sirdaryo.com",
+    "hours": "Ish vaqti",
+    "hours_value": "Dushanba-Juma, 8:00-18:00",
+    "support_247": "7/24 qo'llab-quvvatlash uchun biz bilan bog'lanishingiz mumkin.",
+    "validation": {
+      "name_required": "Ism familiya talab qilinadi.",
+      "email_required": "Elektron pochta talab qilinadi.",
+      "email_invalid": "Iltimos, to'g'ri elektron pochta manzilini kiriting.",
+      "subject_required": "Mavzu talab qilinadi.",
+      "message_required": "Xabar talab qilinadi.",
+      "message_min": "Xabar kamida 10 ta belgidan iborat bo'lishi kerak."
+    }
+  },
+  "footer": {
+    "description": "Ko'p yillik tajribamiz bilan tashkilotingizning bir qismi bo'lishni xohlaymiz.",
+    "services": "Xizmatlar",
+    "company": "Korporativ",
+    "contact": "Aloqa",
+    "newsletter_title": "Yangiliklar byulletenimizga obuna bo'ling",
+    "newsletter_placeholder": "Elektron pochta manzilingiz",
+    "newsletter_button": "Obuna bo'lish",
+    "rights": "Barcha huquqlar himoyalangan."
+  },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "description": "Siz qidirayotgan sahifa mavjud emas yoki ko'chirilgan bo'lishi mumkin.",
+    "button": "Bosh sahifaga qaytish"
+  },
+  "serviceItems": {
+    "business-process-consulting": {
+      "title": "Biznes jarayonlari maslahati",
+      "shortDesc": "Jarayon boshqaruvi texnologiyasi va low-code yechimlar bilan tashkilotlarning ishlash usulini o'zgartiramiz.",
+      "description": "Biznes jarayonlaringizni Dizayn, Modellash, Amalga oshirish, Monitoring va Optimallashtirish bosqichlari orqali boshqarishingizga yordam beramiz.",
+      "benefits": ["Qo'lda ma'lumot kiritishni kamaytirish", "Ishlov berish muddatlarini yaxshilash", "Ichki protseduralarni raqamlashtirish", "Bo'limlar aro nazorat va tashkilotni yaxshilash"],
+      "approach": "Biznes jarayonlarini boshqarish texnologiyasi bilan jarayonlaringizni bir joydan nazorat va tezlik bilan boshqarishingizni ta'minlaymiz."
+    },
+    "technology-consulting": {
+      "title": "Texnologiya maslahati",
+      "shortDesc": "Kompaniyangizning zamonaviy talablarga muvofiq bo'lishi uchun eng so'nggi va samarali texnologiya yechimlarini taqdim etamiz.",
+      "description": "Biznes jarayonlari ilovalaridan IT strategiya ishlab chiqishgacha, infratuzilma baholashdan tizim loyihalashgacha keng qamrovli texnologiya maslahati xizmatini ko'rsatamiz.",
+      "benefits": ["Biznes jarayonlari ilovalari", "IT strategiya ishlab chiqish", "Infratuzilma baholash va tizim loyihalash", "Xarajat-foyda tahlili (ROI)"],
+      "approach": "Mavjud tizimlaringizga xos doimiy qo'llab-quvvatlash va texnik xizmat maslahatini yechim modellash va operatsion protseduralar bilan birga taqdim etamiz."
+    },
+    "project-management": {
+      "title": "Loyiha boshqaruvi",
+      "shortDesc": "Loyiha rejalashtirishdan yetkazib berishgacha butun hayot tsiklini intizomli jarayonlar bilan boshqaramiz.",
+      "description": "Biznes va talab tahlillaridan loyiha rejasi tuzishgacha, arxitektura loyihalashdan batafsil loyihalashgacha butun loyiha hayot tsiklini qamrab oluvchi maslahat xizmatini ko'rsatamiz.",
+      "benefits": ["Eng yuqori sifat standartlarida loyiha yetkazib berish", "Xalqaro standartlarda xavfsiz yetkazib berish", "Manfaatdor tomonlar muvofiqlashtirish", "Viziyadan haqiqatga o'tish"],
+      "approach": "Barcha loyiha manfaatdor tomonlari bilan muvofiqlashtirish orqali ustuvorliklarni belgilab, mijoz viziyasini xalqaro sifat standartlarida amalga oshiramiz."
+    },
+    "rpa": {
+      "title": "Robototexnik jarayon avtomatizatsiyasi (RPA)",
+      "shortDesc": "Sun'iy intellekt va dasturiy ta'minotning kesishuvida yuqori hajmli takrorlanuvchi vazifalarni avtomatlashtiramiz.",
+      "description": "RPA an'anaviy ravishda insonlar tomonidan bajariladigan yuqori hajmli, takrorlanuvchi vazifalarni avtomatlashtirish uchun dasturiy robotlardan foydalanadi.",
+      "benefits": ["Barqaror metodologiyali stabil jarayonlarni avtomatlashtirish", "Standart kiritishlar (Excel, PDF, e-pochta) bilan ishlash", "Qoidalarga asoslangan qaror tizimlari", "Kamida 2 FTE tejashni ta'minlovchi avtomatizatsiya"],
+      "approach": "Avtomatizatsiyaga mos jarayonlarni aniqlab, mavjud tizimlar ustiga qatlam sifatida RPA texnologiyasini tezda joriy etamiz."
+    },
+    "erp": {
+      "title": "ERP tizimlari",
+      "shortDesc": "Texnologiya, xizmat va inson resurslari bo'ylab bir nechta biznes funktsiyalarini avtomatlashtiradigan integratsiyalangan dasturiy yechimlar.",
+      "description": "ERP xarid, buxgalteriya, moliyaviy hisobot, rentabellik noaniqlik va inventar holati kabi muammolarga tubdan yechim taqdim etadi.",
+      "benefits": ["Bir nechta bo'limlardan ma'lumotlar konsolidatsiyasi", "Qo'lda ish va operatsion takrorlanishlarni kamaytirish", "Ongli resurs rejalashtirish qarorlari", "Muammosiz va samaraliroq operatsiyalar"],
+      "approach": "ERP dasturiy ta'minotini joriy etish, xodimlarni o'qitish, biznes talablarni tahlil qilish va jarayon yaxshilash yechimlarini taqdim etamiz."
+    },
+    "crm": {
+      "title": "CRM tizimlari",
+      "shortDesc": "Maxsus ishlab chiqish, ilova boshqaruvi va biznes jarayoni maslahati bilan mijoz munosabatlaringizni mustahkamlaymiz.",
+      "description": "CRM maslahatchilarimiz maxsus ishlab chiqish, ilova boshqaruvi va biznes jarayonlari autsorsing kabi operatsion xizmatlarni taqdim etadi.",
+      "benefits": ["Keng qamrovli biznes yechimlarini joylashtirish va amalga oshirish", "Tashqi yetkazib beruvchi munosabatlarini boshqarish", "Yuqori darajadagi texnologiya yo'l xaritasini yaratish", "Mijoz ehtiyojlarini texnik cheklovlar bilan muvozanatlash"],
+      "approach": "Global miqyosda strategik muvofiqlashtirish orqali biznes maqsadlaringizga mos CRM dasturlarini optimallashtiramiz."
+    },
+    "remote-work": {
+      "title": "Masofaviy ish xizmatlari",
+      "shortDesc": "Ofisdan tashqarida ishlaydigan jamoalaringizning unumdorligini saqlab qolish uchun keng qamrovli yechimlar taqdim etamiz.",
+      "description": "Masofaviy ish tartiblarida asosiy tashvish bo'lgan xodim samaradorligini saqlashga qaratilgan yechimlar taqdim etamiz.",
+      "benefits": ["Ish davomiyligi va tanaffus monitoringi", "Loyiha boshqaruv tizimi integratsiyasi", "Batafsil unumdorlik hisobotlari", "Vaqt yo'qotishlarini aniqlash va oldini olish"],
+      "approach": "Masofaviy operatsiyalaringizni ishonchli boshqarish uchun hisobdorlik va ish oqimi to'siqlari aniqlash vositalarini taqdim etamiz."
+    },
+    "risk-management": {
+      "title": "Risk va muvofiqlik boshqaruvi",
+      "shortDesc": "Risklarni aniqlash, baholash va ustuvorlik berish orqali proaktiv risk boshqaruvini ta'minlaymiz.",
+      "description": "Risk boshqaruvi xizmatimiz risklarni aniqlash, baholash va ustuvorlik berishni qamrab oladi.",
+      "benefits": ["Muvofiqlashtiririlgan resurs taqsimoti orqali risk minimizatsiyasi", "Monitoring va nazorat choralari", "Imkoniyatni amalga oshirish optimizatsiyasi", "Ilova hayot tsikli boshqaruvi (ALM)"],
+      "approach": "Talablarni boshqarish, dasturiy arxitektura, sifat kafolati, texnik xizmat operatsiyalari va versiya boshqaruvini qamrab oluvchi tuzilmali yondashuvni taqdim etamiz."
+    },
+    "software-integration": {
+      "title": "Dasturiy va tizim integratsiyasi",
+      "shortDesc": "Bir yoki bir nechta infratuzilmani to'g'ri va muntazam ishlaydigan yagona tizimga birlashtiramiz.",
+      "description": "Tizim integratsiyasi bir yoki bir nechta infratuzilmani to'g'ri va muntazam ishlaydigan yagona tizimga birlashtirish jarayonidir.",
+      "benefits": ["Turli tizimlarni yagona nuqtadan boshqarish", "Xarajat va risklarni kamaytirish", "Ishlash yaxshilanishlarini maksimallashtirish", "Mavjud dasturiy va apparat ta'minotdan samarali foydalanish"],
+      "approach": "Alohida tizimlarni turli integratsiya texnikalari yordamida birlashtirib yagona nuqtadan muammosiz boshqaruvni ta'minlaymiz."
+    },
+    "data-center": {
+      "title": "Ma'lumotlar markazi boshqaruvi",
+      "shortDesc": "Ma'lumotlar markazlaridagi texnik va IT muammolarni nazorat qilish va boshqarish xizmatini ko'rsatamiz.",
+      "description": "Ma'lumotlar markazi boshqaruvi kompyuter va server operatsiyalarini boshqarish, katta hajmdagi ma'lumotlar, xizmatlar va ilovalarni qayta ishlash va ma'lumotlarni himoya qilishni o'z ichiga oladi.",
+      "benefits": ["Xarajat va murakkablikni kamaytirish", "Optimal mavjudlikni oshirish", "Operatsion samaradorlikni yaxshilash", "Loyiha hayot tsikli davomida qo'llab-quvvatlash"],
+      "approach": "Ma'lumotlar markazi loyihalarining butun hayot tsikli davomida ishonchli energiya boshqaruvi hamkori sifatida qo'llab-quvvatlash ko'rsatamiz."
+    },
+    "server": {
+      "title": "Server joylashtirish",
+      "shortDesc": "Uchinchi tomon provayder ma'lumotlar markazi inshootlarida serverlaringiz uchun joy ijarasi xizmatini ko'rsatamiz.",
+      "description": "Server joylashtirish serverlaringiz va boshqa hisoblash uskunalaringiz uchun uchinchi tomon provayder ma'lumotlar markazi inshootida joy ijaraga olishdir.",
+      "benefits": ["O'z inshootingizni qurish kapital xarajatlarini bartaraf etish", "Fizik serverlaringiz ustidan to'liq nazorat", "Tarmoq infratuzilmasi va fizik xavfsizlik", "Zaxira quvvat va sovutish tizimlari"],
+      "approach": "Server joylashtirish xizmatimiz bilan kapital xarajatlaringizni bartaraf etgan holda fizik serverlaringiz ustidan to'liq egalik va nazoratni ta'minlaymiz."
+    },
+    "user-support": {
+      "title": "Oxirgi foydalanuvchi qo'llab-quvvatlashi",
+      "shortDesc": "Dasturchi bo'lmagan foydalanuvchilarga kompyuter ilovalari va tizimlari bilan samaraliroq ishlash imkonini beramiz.",
+      "description": "Oxirgi foydalanuvchi qo'llab-quvvatlash xizmatimiz texnik bo'lmagan foydalanuvchilarga texnologiya rivojlanish jarayoniga yaxshiroq integratsiyalanishga yordam beradi.",
+      "benefits": ["Oxirgi foydalanuvchilarning tezroq va samaraliroq ishlashi", "Proaktiv texnik xizmat va muammolarni oldini olish", "Uzluksiz boshqaruv va yangilash", "Tizim ishonchliligi va foydalanuvchi unumdorligi"],
+      "approach": "Muntazam joyida tashrif buyurish orqali qurilmalaringiz yangilangan va muammosiz qolishini ta'minlaymiz."
+    },
+    "network": {
+      "title": "Tarmoq boshqaruvi",
+      "shortDesc": "Kompyuter tarmoqlarini boshqarish, nosozlik tahlili, ishlash boshqaruvi va sifat ta'minoti xizmatini ko'rsatamiz.",
+      "description": "Tarmoq boshqaruvi xizmatimiz nosozlik boshqaruvi, konfiguratsiya boshqaruvi, foydalanish monitoringi, ishlash boshqaruvi va xavfsizlik boshqaruvini qamrab oladi.",
+      "benefits": ["Funktsional va samarali tarmoq tizimlari loyihalash", "Rejalashtirilgan tarmoq mavjudligi", "Ma'lumotlar bazasi himoyasi va xavfsizlik tizimlari", "Kundalik zaxiralash shu jumladan muntazam tarmoq vazifalari"],
+      "approach": "Server, tarmoq ilovalari va resurslarni boshqarishdan antivirus, xavfsizlik devori yangilanishlari va autentifikatsiya konfiguratsiyasigacha keng qamrovli tarmoq boshqaruvini taqdim etamiz."
+    },
+    "security": {
+      "title": "Xavfsizlik",
+      "shortDesc": "Axborot risklarini kamaytirish orqali axborotni himoya qilish amaliyotlarini amalga oshiramiz.",
+      "description": "Axborot xavfsizligi axborot risklarini kamaytirish orqali ma'lumotlarni himoya qilishni o'z ichiga oladi. Maxfiylik, yaxlitlik va mavjudlik uchta muhim ustun bo'ylab muvozanatni ta'minlaymiz.",
+      "benefits": ["Aktivlarni aniqlash va tahdid baholash", "Risk baholash va davolash", "Tegishli xavfsizlik nazoratlarini tanlash va amalga oshirish", "Uzluksiz monitoring va yaxshilash imkoniyatlari"],
+      "approach": "Ma'lumotlar, aktivlar, potentsial tahdidlar va zaifliklarni aniqlab, risklarni baholab va tegishli nazorat choralarini qo'llab sistematik xavfsizlik jarayonini amalga oshiramiz."
+    },
+    "cloud": {
+      "title": "Bulut yechimlari",
+      "shortDesc": "Internet orqali ulangan ma'lumotlar markazlari orqali talab bo'yicha hisoblash resurslari va ma'lumotlarni saqlash xizmatini ko'rsatamiz.",
+      "description": "Bulut xizmatimiz internet orqali ulangan ma'lumotlar markazlari orqali talab bo'yicha hisoblash resurslari va ma'lumotlarni saqlashni ta'minlaydi.",
+      "benefits": ["Maxsus korporativ bulut serverlari", "Yuqori mavjudlik va yuk muvozanati", "Tezkor ma'lumotlarni zaxiralash va tiklash", "Miqyosda tejamkor operatsiyalar"],
+      "approach": "Resurs almashish tamoyillari, apparat virtualizatsiya, xizmatga yo'naltirilgan arxitektura va avtomatik hisoblash imkoniyatlarini boshqarish bilan bulut infratuzilmangizni quramiz."
+    }
+  }
+}
